@@ -21,13 +21,13 @@ names(downloader)
 
 ## ----load_single--------------------------------------------------------------
 # Load the first available dataset
-epoch_data <- downloader$FragilityData_subpt01_1
+epoch_data <- downloader$jhh_sub101_run1
 
 epoch_data
 
 ## ----load_multiple------------------------------------------------------------
 # Load two datasets
-selected_data <- c("FragilityData_subpt01_1", "FragilityData_subpt01_2")
+selected_data <- c("jhh_sub101_run1", "jhh_sub101_run2")
 epoch_list <- downloader[selected_data]
 
 epoch_list
